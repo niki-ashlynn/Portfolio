@@ -59,115 +59,20 @@ a:focus-visible,button:focus-visible {outline-color:#a47690}
 .image-label {background:#ffffffcc;color:#76586b;border-color:#e9dbe2}
 .image-number {color:#76586b}
 
+/* CV button and profile photo */
+.cv-btn { background:#F5E5EC; color:#46343F; border:1px solid #E8CBD8; border-radius:30px; }
+.cv-btn:hover { background:#E8CBD8; }
+.profile-container { display:flex; align-items:center; justify-content:center; padding:25px; min-width:0; }
+.profile-image { width:100%; max-width:320px; aspect-ratio:3/4; object-fit:cover; border-radius:24px; border:6px solid #F5E5EC; box-shadow:0 12px 35px rgba(152,120,138,.15); }
+@media(max-width:700px) { .profile-image { max-width:240px; } }
 
-/* ===========================
-   DOWNLOAD CV BUTTON
-=========================== */
+/* Homepage project screenshots */
+.project-photo-container { width:100%; aspect-ratio:16/10; overflow:hidden; background:#FFF3F6; border-radius:16px 16px 0 0; border-bottom:1px solid #E8CBD8; }
+.project-thumbnail { display:block; width:100%; height:100%; object-fit:contain; transition:transform .3s ease; }
+.project-card:hover .project-thumbnail { transform:scale(1.025); }
 
-.cv-btn {
-    background: #F5E5EC;
-    color: #46343F;
-    border: 1px solid #E8CBD8;
-
-    padding: 11px 22px;
-    border-radius: 30px;
-
-    font-size: 12px;
-    font-weight: 600;
-
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-
-    transition: all 0.25s ease;
-}
-
-.cv-btn:hover {
-    background: #E8CBD8;
-    color: #46343F;
-    border-color: #D5AABB;
-
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(152, 120, 138, 0.15);
-}
-
-.cv-btn span {
-    font-size: 17px;
-    font-weight: 700;
-}
-
-/* ==========================
-   HOMEPAGE PROJECT IMAGES
-========================== */
-
-.project-photo-container {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-
-    overflow: hidden;
-    background: #FFF3F6;
-
-    border-radius: 16px 16px 0 0;
-    border-bottom: 1px solid #E8CBD8;
-}
-
-.project-thumbnail {
-    display: block;
-
-    width: 100%;
-    height: 100%;
-
-    object-fit: contain;
-
-    transition: transform 0.3s ease;
-}
-
-.project-card:hover .project-thumbnail {
-    transform: scale(1.025);
-}
-
-
-/* ==========================
-   READ MORE PROJECT IMAGES
-========================== */
-
-.project-screenshot {
-    margin: 20px 0;
-}
-
-.project-screenshot a {
-    display: block;
-}
-
-.detail-image {
-    display: block;
-
-    width: 100%;
-    height: auto;
-
-    border-radius: 14px;
-    border: 1px solid #E8CBD8;
-
-    background: #FFF3F6;
-
-    box-shadow: 0 5px 20px
-        rgba(152, 120, 138, 0.12);
-
-    cursor: zoom-in;
-
-    transition: box-shadow 0.3s ease;
-}
-
-.detail-image:hover {
-    box-shadow: 0 8px 25px
-        rgba(152, 120, 138, 0.22);
-}
-
-.project-screenshot figcaption {
-    margin-top: 12px;
-
-    font-size: 13px;
-    text-align: center;
-    color: #98788A;
-}
+/* Read More project screenshots */
+.project-screenshot { margin:20px 0; }
+.project-screenshot a { display:block; }
+.detail-image { display:block; width:100%; height:auto; border-radius:14px; border:1px solid #E8CBD8; background:#FFF3F6; box-shadow:0 5px 20px rgba(152,120,138,.12); cursor:zoom-in; }
+.project-screenshot figcaption { margin-top:12px; font-size:13px; text-align:center; color:#98788A; }
