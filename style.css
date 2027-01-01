@@ -82,3 +82,30 @@ a:focus-visible,button:focus-visible {outline-color:#a47690}
 .about-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; align-items: stretch; }
 .about-grid .about-panel, .about-grid .explore-panel { grid-column: auto; grid-row: auto; min-width: 0; }
 @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } }
+
+
+/* CENTERED HERO — NO PROFILE PHOTO */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero-copy {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    min-width: 0;
+}
+.hero-copy > p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.hero .actions,
+.hero .socials {
+    justify-content: center;
+}
+@media (max-width: 470px) {
+    .hero h1 { font-size: clamp(38px, 11vw, 58px); }
+}
