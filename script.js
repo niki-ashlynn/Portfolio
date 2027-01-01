@@ -15,18 +15,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 .filter(p => filter === 'all' || p.category === filter)
                 .map((p, i) => `
                     <article class="project-card">
-                        ${p.image ? `
-                            <div class="project-photo-container">
-                                <img src="${esc(p.image)}" alt="${esc(p.title)} screenshot"
-                                    class="project-thumbnail" loading="lazy">
-                            </div>
-                        ` : `
-                            <div class="project-image image-${esc(p.category)}">
-                                <span class="project-icon">${esc(p.icon)}</span>
-                                <span class="image-label">${esc(p.label)}</span>
-                                <span class="image-number">0${i + 1} / WORK</span>
-                            </div>
-                        `}
+                        <div class="project-image image-${esc(p.category)}">
+                            <span class="project-icon">${esc(p.icon)}</span>
+                            <span class="image-label">${esc(p.label)}</span>
+                            <span class="image-number">0${i + 1} / WORK</span>
+                        </div>
                         <div class="project-body">
                             <div class="project-meta">${esc(p.label)} · ${esc(p.year)}</div>
                             <h3>${esc(p.title)}</h3>
