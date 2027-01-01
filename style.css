@@ -76,3 +76,9 @@ a:focus-visible,button:focus-visible {outline-color:#a47690}
 .project-screenshot a { display:block; }
 .detail-image { display:block; width:100%; height:auto; border-radius:14px; border:1px solid #E8CBD8; background:#FFF3F6; box-shadow:0 5px 20px rgba(152,120,138,.12); cursor:zoom-in; }
 .project-screenshot figcaption { margin-top:12px; font-size:13px; text-align:center; color:#98788A; }
+
+
+/* About section without decorative panel */
+.about-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; align-items: stretch; }
+.about-grid .about-panel, .about-grid .explore-panel { grid-column: auto; grid-row: auto; min-width: 0; }
+@media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } }
