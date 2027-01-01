@@ -27,7 +27,7 @@ const projects = [
         ],
         "outcome": "An ongoing project demonstrating how to turn messy transaction data into a structured dataset. Final revenue insights and dashboard results are still being developed.",
         "github": "",
-        "image": "assets/images/Skincare Sales analysis Dashboard.png"
+        "image": "assets/images/skincare-sales-dashboard.png"
     },
     {
         "id": "smart-inventory",
