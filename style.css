@@ -96,3 +96,78 @@ a:focus-visible,button:focus-visible {outline-color:#a47690}
     font-size: 17px;
     font-weight: 700;
 }
+
+/* ==========================
+   HOMEPAGE PROJECT IMAGES
+========================== */
+
+.project-photo-container {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+    background: #FFF3F6;
+
+    border-radius: 16px 16px 0 0;
+    border-bottom: 1px solid #E8CBD8;
+}
+
+.project-thumbnail {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-thumbnail {
+    transform: scale(1.025);
+}
+
+
+/* ==========================
+   READ MORE PROJECT IMAGES
+========================== */
+
+.project-screenshot {
+    margin: 20px 0;
+}
+
+.project-screenshot a {
+    display: block;
+}
+
+.detail-image {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border-radius: 14px;
+    border: 1px solid #E8CBD8;
+
+    background: #FFF3F6;
+
+    box-shadow: 0 5px 20px
+        rgba(152, 120, 138, 0.12);
+
+    cursor: zoom-in;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.detail-image:hover {
+    box-shadow: 0 8px 25px
+        rgba(152, 120, 138, 0.22);
+}
+
+.project-screenshot figcaption {
+    margin-top: 12px;
+
+    font-size: 13px;
+    text-align: center;
+    color: #98788A;
+}
